@@ -1,12 +1,12 @@
 Summary:	Picture-viewer for the Xfce desktop environment
 Summary(pl.UTF-8):	Przeglądarka obrazów dla środowiska Xfce
 Name:		ristretto
-Version:	0.14.0
+Version:	0.14.1
 Release:	1
 License:	GPL v2
 Group:		X11/Applications/Graphics
 Source0:	https://archive.xfce.org/src/apps/ristretto/0.14/%{name}-%{version}.tar.xz
-# Source0-md5:	63b94c3e3fab28c4533697f36ee6caa2
+# Source0-md5:	1f8a9f7705b0e51d8e574b76e2659e1b
 Patch0:		%{name}-desktop.patch
 URL:		https://goodies.xfce.org/projects/applications/ristretto/
 BuildRequires:	cairo-devel >= 1.10.0
